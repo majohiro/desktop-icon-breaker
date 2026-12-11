@@ -61,9 +61,9 @@ public partial class MainWindow : Window
 
     private static readonly CharacterDefinition[] CharacterCatalog =
     [
-        new("cxk", "cxk-ball", ["paddle_1.png", "paddle_2.png"], ["paddle2_2.png", "paddle3_2.png"], ["paddle2_1.png", "paddle3_1.png"], ["paddle4_2.png"], ["paddle4_1.png"], false),
-        new("大肥鱼", "deepseek-whale", ["idle.png"], ["move.png"], ["move.png"], ["catch.png"], ["catch.png"], true),
-        new("奶娃", "naiwa-chatpet", ["idle.png"], ["move.png"], ["move.png"],
+        new("cxk", "cxk", ["paddle_1.png", "paddle_2.png"], ["paddle2_2.png", "paddle3_2.png"], ["paddle2_1.png", "paddle3_1.png"], ["paddle4_2.png"], ["paddle4_1.png"], false),
+        new("大肥鱼", "大肥鱼", ["idle.png"], ["move.png"], ["move.png"], ["catch.png"], ["catch.png"], true),
+        new("奶娃", "奶娃", ["idle.png"], ["move.png"], ["move.png"],
             ["catch_01.png", "catch_02.png", "catch_03.png", "catch_04.png", "catch_05.png", "catch_06.png", "catch_07.png", "catch_08.png",
              "catch_09.png", "catch_10.png", "catch_11.png", "catch_12.png", "catch_13.png", "catch_14.png", "catch_15.png", "catch_16.png"],
             ["catch_01.png", "catch_02.png", "catch_03.png", "catch_04.png", "catch_05.png", "catch_06.png", "catch_07.png", "catch_08.png",

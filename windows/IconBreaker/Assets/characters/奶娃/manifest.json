@@ -1,5 +1,5 @@
 {
-  "id": "naiwa-chatpet",
+  "id": "奶娃",
   "name": "奶蛙 NaiWaChatPet",
   "source": "project-supplied renders (dot-naiwa-0005 / dot-naiwa-0204 / dot-naiwa-0325)",
   "pipeline": "Alpha bounding box cropped, ground line aligned, normalized onto a 420x560 canvas and scaled so the body height matches the idle frame; catch frames sampled every 4th frame of the 64-frame GIF (16 frames, 24 fps in game).",

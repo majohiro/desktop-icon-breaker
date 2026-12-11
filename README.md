@@ -57,6 +57,6 @@ python -m http.server 8000
 
 ## 来源与授权
 
-打砖块玩法方向参考 `yangyunhe369/h5-game-blockBreaker`，桌面图标游戏形态参考 `liuxiaogang-com/desktop-icon-billiards`，难度与人物动画参考 `hrhello/cxk-ball`、`MerZlin/dsh-pet-indesktop` 和 `SbongeBobybl/NaiWaChatPet`。cxk 角色的帧按其 MIT 许可附带许可证与归属说明；大肥鱼角色动画根据用户提供的三视图生成。奶娃角色不再使用上游素材，待机、移动和接球动画由项目作者自带渲染图制作（抠除白底、按 alpha 裁切、对齐脚底后统一到 420×560 画布），接球大笑音效从项目作者提供的录制视频里分离并剪辑，处理说明见 `windows/IconBreaker/Assets/characters/naiwa-chatpet/ASSET-NOTICE.md`；上游项目名仅用于角色称呼，本项目没有复制其代码或美术资源。
+打砖块玩法方向参考 `yangyunhe369/h5-game-blockBreaker`，桌面图标游戏形态参考 `liuxiaogang-com/desktop-icon-billiards`，难度与人物动画参考 `hrhello/cxk-ball`、`MerZlin/dsh-pet-indesktop` 和 `SbongeBobybl/NaiWaChatPet`。cxk 角色的帧按其 MIT 许可附带许可证与归属说明；大肥鱼角色动画根据用户提供的三视图生成。奶娃角色不再使用上游素材，待机、移动和接球动画由项目作者自带渲染图制作（抠除白底、按 alpha 裁切、对齐脚底后统一到 420×560 画布），接球大笑音效从项目作者提供的录制视频里分离并剪辑，处理说明见 `windows/IconBreaker/Assets/characters/奶娃/ASSET-NOTICE.md`；上游项目名仅用于角色称呼，本项目没有复制其代码或美术资源。
 
 本项目按 MIT License 发布，见 `LICENSE`。
