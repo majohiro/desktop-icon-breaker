@@ -1,6 +1,7 @@
 # Icon Breaker · 桌面图标打砖块
 
 一个开源桌面打砖块原型，包含浏览器玩法预览和 Windows 原生桌面图标版本。
+<img width="1313" height="1023" alt="9929228e394dec8de76c8a753b88ea0e" src="https://github.com/user-attachments/assets/b4abab03-3cb4-42a8-b58b-d34ef3c90923" />
 
 ## 玩法
 
