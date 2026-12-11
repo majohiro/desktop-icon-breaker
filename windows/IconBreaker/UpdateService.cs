@@ -24,7 +24,7 @@ internal static class UpdateService
 {
     // ====== 发布前只需要改这里：换成你自己的 GitHub 仓库 ======
     // 例如 https://github.com/yourname/icon-breaker 就填 "yourname" 和 "icon-breaker"
-    private const string DefaultOwner = "";
+    private const string DefaultOwner = "majohiro";
     private const string DefaultRepo = "icon-breaker";
     private const string DefaultAsset = "IconBreaker-win-x64.zip";
     private const string DefaultApiBase = "https://api.github.com";
