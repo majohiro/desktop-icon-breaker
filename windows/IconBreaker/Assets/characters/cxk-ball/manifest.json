@@ -1,0 +1,13 @@
+{
+  "id": "cxk-ball",
+  "name": "CXK Ball 人物",
+  "source": "https://github.com/hrhello/cxk-ball",
+  "license": "MIT",
+  "actions": {
+    "idle": ["paddle_1.png", "paddle_2.png"],
+    "move_left": ["paddle2_2.png", "paddle3_2.png"],
+    "move_right": ["paddle2_1.png", "paddle3_1.png"],
+    "catch_left": ["paddle4_2.png"],
+    "catch_right": ["paddle4_1.png"]
+  }
+}

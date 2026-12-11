@@ -1,0 +1,13 @@
+{
+  "id": "deepseek-whale",
+  "name": "蓝色大肥鱼 Q版",
+  "source": "User-provided front, side, and back character references",
+  "actions": {
+    "idle": ["idle.png"],
+    "move_left": ["move.png"],
+    "move_right": ["move.png"],
+    "catch_left": ["catch.png"],
+    "catch_right": ["catch.png"]
+  },
+  "notes": "Transparent game sprites generated from the user's supplied character views."
+}

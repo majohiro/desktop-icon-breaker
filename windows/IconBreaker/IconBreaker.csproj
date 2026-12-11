@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>IconBreaker</AssemblyName>
+    <RootNamespace>IconBreaker</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <!-- 版本号会被「检查更新」用来和 GitHub Release 的 tag 比较；发新版时请同步修改 Releases 的 tag -->
+    <Version>1.0.0</Version>
+    <AssemblyTitle>Icon Breaker</AssemblyTitle>
+    <Product>Icon Breaker</Product>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- 只装了较新 .NET 运行时的机器也能直接运行，不必额外安装 .NET 8 桌面运行时 -->
+    <RollForward>Major</RollForward>
+    <!-- WFAC010 是 WinForms 分析器针对 WPF 清单给出的建议；
+         本项目的 Per-Monitor V2 声明写在 app.manifest 里，对 WPF 是正确做法，故忽略该提示 -->
+    <NoWarn>$(NoWarn);WFAC010</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- 同时启用 WPF 与 WinForms 时，隐式 using 会让 Application、Image、KeyEventArgs、
+         MouseEventArgs 等类型在两个命名空间之间产生歧义；移除 WinForms 与 System.Drawing 的
+         隐式 using，代码里统一用 Forms.* 别名访问 WinForms 类型 -->
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Assets\characters\**\*.*" CopyToOutputDirectory="PreserveNewest" />
+    <Resource Include="Assets\app.ico" />
+  </ItemGroup>
+</Project>

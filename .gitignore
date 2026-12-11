@@ -1,0 +1,21 @@
+# 构建产物
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+
+# 自包含发布临时目录
+windows/IconBreaker/bin/
+windows/IconBreaker/obj/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# 运行时生成的日志
+*.log

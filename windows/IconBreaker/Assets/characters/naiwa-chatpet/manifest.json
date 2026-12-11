@@ -1,0 +1,92 @@
+{
+  "id": "naiwa-chatpet",
+  "name": "奶蛙 NaiWaChatPet",
+  "source": "project-supplied renders (dot-naiwa-0005 / dot-naiwa-0204 / dot-naiwa-0325)",
+  "pipeline": "Alpha bounding box cropped, ground line aligned, normalized onto a 420x560 canvas and scaled so the body height matches the idle frame; catch frames sampled every 4th frame of the 64-frame GIF (16 frames, 24 fps in game).",
+  "frames": {
+    "idle": {
+      "file": "idle.png",
+      "sha256": "9dd79e6b0e165d3466c57fcf557a2bf4832f1638d058f22c056fe59c20fdc44d"
+    },
+    "move": {
+      "file": "move.png",
+      "sha256": "8a9e03e8c9ba9081835a10ca4fb1171485feb51c15d18f6b376a3852653eee9c"
+    },
+    "catch": [
+      {
+        "file": "catch_01.png",
+        "sha256": "338badbe6ce497eac2ccabc50102a6b8cbb6cc7f824e34845dbd82daa92ec2f7"
+      },
+      {
+        "file": "catch_02.png",
+        "sha256": "420e71429cd2182fed818ea338f27369cf55fa9514e56ed131c00b97f087f234"
+      },
+      {
+        "file": "catch_03.png",
+        "sha256": "467dc2638d129368fa7b485f3830ece240868c55e805871c46bcb06db68ccc44"
+      },
+      {
+        "file": "catch_04.png",
+        "sha256": "85d95a6676f31c95a1cfc531a3e369dbc9f0dc6124390ef1b640f3e86f96c0d1"
+      },
+      {
+        "file": "catch_05.png",
+        "sha256": "36b081f5ea4f32af2c8f92ca5bfb82d72e33f62adc2a8bc4d940ebba92a1b6f0"
+      },
+      {
+        "file": "catch_06.png",
+        "sha256": "c6e2cc4efd87429e654d70cce7fa3f5b5905a7f1666336eca3fd33ab3d9a3f56"
+      },
+      {
+        "file": "catch_07.png",
+        "sha256": "23b40e49562e8a082c0c02fcc8380d066be324ee4896f73917a9355cf30aa3fd"
+      },
+      {
+        "file": "catch_08.png",
+        "sha256": "b7b41ec38c83092943ae9d4aae39193f8eba420a6468ea409ef836bcdf69829b"
+      },
+      {
+        "file": "catch_09.png",
+        "sha256": "0df02533350c13f01d7bf0f535d3376a6b184d49954434d13e475a1ee60a2330"
+      },
+      {
+        "file": "catch_10.png",
+        "sha256": "881ecd85f785d9669751325145ef4832006e02d346dcaf49b7e68f0ded484fc6"
+      },
+      {
+        "file": "catch_11.png",
+        "sha256": "6f174180aab4d5a6d808236ac4288a60da3627b94c6ea69ee2087dc22c4cdcb0"
+      },
+      {
+        "file": "catch_12.png",
+        "sha256": "a6908d0746baacde406b45443b103fdcdfe8bcd5563e871b970532c9391e2849"
+      },
+      {
+        "file": "catch_13.png",
+        "sha256": "dcf97f2a1aa9e075de745c0a6e725ec1b031f1a291c35cf2f2a1e3375b6737bd"
+      },
+      {
+        "file": "catch_14.png",
+        "sha256": "738afc9b3196621a64f7f6e16d93e0e863a871de2667837dc9b0fd5ad9c7e62b"
+      },
+      {
+        "file": "catch_15.png",
+        "sha256": "395f827e693b40c38b6fcbba6c34a9c11e6fd8cb54f350ab9d1e91929c59e8ac"
+      },
+      {
+        "file": "catch_16.png",
+        "sha256": "8262546cde77ce41bf70bd3d9d59899eb2dc41a6aa6c1865852c8c9e373402d8"
+      }
+    ]
+  },
+  "canvas": {
+    "width": 420,
+    "height": 560
+  },
+  "note": "Frames and the catch sound were generated for this project from the author's own renders and recording; no third-party asset repository is used.",
+  "sound": {
+    "file": "laugh.wav",
+    "sha256": "635aa232d9d3717ffb574a3928b986ae848bfdb9d0a89fc2d4f2b52b73a96d14",
+    "note": "catch sound, cut from the author's screen recording (source 6.32-8.12s), mono 22050 Hz 16-bit"
+  }
+}

@@ -1,0 +1,11 @@
+# 统一换行，避免 Windows 用户和 macOS 克隆后出现整文件差异
+* text=auto eol=lf
+
+# 二进制资源不要做文本转换
+*.ico binary
+*.png binary
+*.gif binary
+*.wav binary
+*.zip binary
+*.exe binary
+*.pdb binary
