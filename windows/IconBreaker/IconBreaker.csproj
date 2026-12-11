@@ -10,7 +10,7 @@
     <RootNamespace>IconBreaker</RootNamespace>
     <ApplicationIcon>Assets\app.ico</ApplicationIcon>
     <!-- 版本号会被「检查更新」用来和 GitHub Release 的 tag 比较；发新版时请同步修改 Releases 的 tag -->
-    <Version>1.0.1</Version>
+    <Version>1.0.2</Version>
     <AssemblyTitle>Icon Breaker</AssemblyTitle>
     <Product>Icon Breaker</Product>
     <ApplicationManifest>app.manifest</ApplicationManifest>
