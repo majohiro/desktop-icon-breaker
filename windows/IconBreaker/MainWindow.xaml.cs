@@ -61,7 +61,7 @@ public partial class MainWindow : Window
 
     private static readonly CharacterDefinition[] CharacterCatalog =
     [
-        new("cxk", "cxk", ["paddle_1.png", "paddle_2.png"], ["paddle2_2.png", "paddle3_2.png"], ["paddle2_1.png", "paddle3_1.png"], ["paddle4_2.png"], ["paddle4_1.png"], false),
+        new("跳舞男孩", "跳舞男孩", ["paddle_1.png", "paddle_2.png"], ["paddle2_2.png", "paddle3_2.png"], ["paddle2_1.png", "paddle3_1.png"], ["paddle4_2.png"], ["paddle4_1.png"], false),
         new("大肥鱼", "大肥鱼", ["idle.png"], ["move.png"], ["move.png"], ["catch.png"], ["catch.png"], true),
         new("奶娃", "奶娃", ["idle.png"], ["move.png"], ["move.png"],
             ["catch_01.png", "catch_02.png", "catch_03.png", "catch_04.png", "catch_05.png", "catch_06.png", "catch_07.png", "catch_08.png",
@@ -103,7 +103,7 @@ public partial class MainWindow : Window
         _particles.Clear(); _iconsGathered = false; _gatherElapsed = 0;
         ScoreText.Text = "0000"; LivesText.Text = "♥ ♥ ♥";
         OverlayTitle.Text = "让桌面图标弹起来";
-        OverlayDescription.Text = "选择 cxk、大肥鱼或奶娃作为接球角色，并设置小球图标和难度。桌面文件不会移动或删除。";
+        OverlayDescription.Text = "选择跳舞男孩、大肥鱼或奶娃作为接球角色，并设置小球图标和难度。桌面文件不会移动或删除。";
         PlayButton.Content = "开始游戏"; Overlay.Visibility = Visibility.Visible; PauseButton.Content = "暂停";
         ResetBoard();
     }
